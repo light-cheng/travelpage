@@ -1,0 +1,11 @@
+{
+  "name": "travelpage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill for generating and maintaining shared mobile travel handbook pages on GitHub and Cloudflare Pages + D1.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test skills/travelpage/scripts/tests/*.test.mjs && npm --prefix skills/travelpage/assets/template test"
+  }
+}

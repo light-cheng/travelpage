@@ -1,0 +1,26 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Poppler for PDF ticket previews
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Install template dependencies
+        run: npm --prefix skills/travelpage/assets/template ci
+      - name: Run script and template tests
+        run: npm test
+      - name: Verify fixture PDF ticket build
+        run: |
+          node skills/travelpage/scripts/create.mjs /tmp/travelpage-ci
+          node /tmp/travelpage-ci/tests/prepare-build-fixture.mjs
+          npm --prefix /tmp/travelpage-ci run build

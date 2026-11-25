@@ -1,0 +1,24 @@
+{
+  "name": "travelpage",
+  "owner": {
+    "name": "Light Cheng",
+    "url": "https://github.com/light-cheng"
+  },
+  "description": "Standalone agent skill for generating and maintaining protected mobile travel handbook pages on GitHub and Cloudflare Pages + D1.",
+  "plugins": [
+    {
+      "name": "travelpage",
+      "source": "./",
+      "description": "Generate and maintain protected mobile travel handbook pages with shared expenses, to-do lists, and ticket previews on GitHub and Cloudflare Pages + D1.",
+      "category": "productivity",
+      "keywords": [
+        "agent-skills",
+        "claude-code",
+        "travel",
+        "cloudflare-pages",
+        "cloudflare-d1",
+        "itinerary"
+      ]
+    }
+  ]
+}

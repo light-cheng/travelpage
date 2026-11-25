@@ -1,0 +1,23 @@
+{
+  "name": "travelpage",
+  "version": "0.1.0",
+  "description": "Generate and maintain protected mobile travel handbook pages with shared expenses, to-do lists, and ticket previews on GitHub and Cloudflare Pages + D1.",
+  "author": {
+    "name": "Light Cheng",
+    "url": "https://github.com/light-cheng"
+  },
+  "homepage": "https://github.com/light-cheng/travelpage",
+  "repository": "https://github.com/light-cheng/travelpage",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "travel",
+    "cloudflare-pages",
+    "cloudflare-d1",
+    "itinerary"
+  ],
+  "skills": [
+    "./skills/travelpage"
+  ]
+}
